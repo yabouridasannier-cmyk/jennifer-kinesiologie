@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /rendez-vous
+
+Sitemap: https://www.jennifer-kinesiologie.fr/sitemap.xml
